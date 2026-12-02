@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+  <title id="t">Why the error count can rise while the program improves</title>
+  <desc id="d">The Java example starts with one parse error. Fixing it lets javac type-check the file and report two type errors, so the total rises from one to two, but parse errors fall from one to zero, so the round is kept. The next round removes both type errors.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d3d3a"/></marker>
+    <style>
+      text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#1d1d1b}
+      .h{font-size:16px;font-weight:650}.s{font-size:12.5px;fill:#5c5b56}.m{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+      .big{font-size:30px;font-weight:700}.ln{stroke:#3d3d3a;stroke-width:1.8;fill:none}
+    </style>
+  </defs>
+  <g>
+    <rect x="20" y="40" width="240" height="190" rx="14" fill="#fbe4e2" stroke="#b3261e" stroke-width="1.5"/>
+    <text x="140" y="70" text-anchor="middle" class="h">Original</text>
+    <text x="140" y="112" text-anchor="middle" class="big">(1, 1)</text>
+    <text x="140" y="134" text-anchor="middle" class="s">(parse errors, all errors)</text>
+    <text x="40" y="168" class="m">';' expected</text>
+    <text x="40" y="190" class="s">javac stops here: type errors</text>
+    <text x="40" y="208" class="s">are not reported yet</text>
+  </g>
+  <path d="M260 135 H325" class="ln" marker-end="url(#a)"/>
+  <text x="292" y="122" text-anchor="middle" class="s">round 1</text>
+  <g>
+    <rect x="330" y="40" width="240" height="190" rx="14" fill="#fdf1dc" stroke="#a76b00" stroke-width="1.5"/>
+    <text x="450" y="70" text-anchor="middle" class="h">After round 1</text>
+    <text x="450" y="112" text-anchor="middle" class="big">(0, 2)</text>
+    <text x="450" y="134" text-anchor="middle" class="s">more errors, yet better</text>
+    <text x="350" y="168" class="m">cannot find symbol: mena</text>
+    <text x="350" y="190" class="m">cannot find symbol: Strin</text>
+    <text x="350" y="212" class="s">the file now parses</text>
+  </g>
+  <path d="M570 135 H635" class="ln" marker-end="url(#a)"/>
+  <text x="602" y="122" text-anchor="middle" class="s">round 2</text>
+  <g>
+    <rect x="640" y="40" width="240" height="190" rx="14" fill="#e3f2ea" stroke="#1f7a4d" stroke-width="1.5"/>
+    <text x="760" y="70" text-anchor="middle" class="h">After round 2</text>
+    <text x="760" y="112" text-anchor="middle" class="big">(0, 0)</text>
+    <text x="760" y="134" text-anchor="middle" class="s">compiles</text>
+    <text x="660" y="168" class="m">mean(xs)</text>
+    <text x="660" y="190" class="m">String label</text>
+    <text x="660" y="212" class="s">tests 2/2 pass</text>
+  </g>
+  <text x="450" y="275" text-anchor="middle" class="s">Scores compare left to right: fewer parse errors always wins; the total breaks ties.</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">The Code Corrector pipeline</title>
+  <desc id="d">Source code is compiled. If it compiles it is returned unchanged. Otherwise FixPass repairs it. If it still does not compile, an open coding model repairs it in rounds, each judged by the compiler. The output is corrected code, a diff, the compiler log and test results.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d3d3a"/></marker>
+    <style>
+      text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#1d1d1b}
+      .h{font-size:17px;font-weight:650}.s{font-size:13px;fill:#5c5b56}.y{font-size:13px;font-weight:600;fill:#1f7a4d}.n{font-size:13px;font-weight:600;fill:#b3261e}
+      .ln{stroke:#3d3d3a;stroke-width:1.8;fill:none}
+    </style>
+  </defs>
+  <!-- source -->
+  <rect x="20" y="130" width="130" height="80" rx="12" fill="#fff" stroke="#c9c6bc" stroke-width="1.5"/>
+  <text x="85" y="165" text-anchor="middle" class="h">Source</text>
+  <text x="85" y="186" text-anchor="middle" class="s">C or Java, one file</text>
+  <path d="M150 170 H195" class="ln" marker-end="url(#a)"/>
+  <!-- compile -->
+  <rect x="200" y="120" width="160" height="100" rx="12" fill="#e9eef3" stroke="#5a7389" stroke-width="1.5"/>
+  <text x="280" y="160" text-anchor="middle" class="h">Compile</text>
+  <text x="280" y="182" text-anchor="middle" class="s">gcc / javac</text>
+  <text x="280" y="200" text-anchor="middle" class="s">count errors</text>
+  <path d="M280 120 V60 H834" class="ln" marker-end="url(#a)"/>
+  <text x="292" y="92" class="y">compiles</text>
+  <text x="520" y="52" text-anchor="middle" class="s">returned byte-for-byte unchanged</text>
+  <path d="M360 170 H405" class="ln" marker-end="url(#a)"/>
+  <text x="366" y="160" class="n">fails</text>
+  <!-- fixpass -->
+  <rect x="410" y="120" width="170" height="100" rx="12" fill="#e3f2ea" stroke="#1f7a4d" stroke-width="1.5"/>
+  <text x="495" y="155" text-anchor="middle" class="h">FixPass</text>
+  <text x="495" y="177" text-anchor="middle" class="s">no model, CPU only</text>
+  <text x="495" y="195" text-anchor="middle" class="s">compiler as oracle</text>
+  <path d="M495 120 V85 H834" class="ln" marker-end="url(#a)"/>
+  <text x="505" y="108" class="y">compiles</text>
+  <path d="M580 170 H625" class="ln" marker-end="url(#a)"/>
+  <text x="586" y="160" class="n">fails</text>
+  <!-- model loop -->
+  <rect x="630" y="120" width="170" height="100" rx="12" fill="#fdf1dc" stroke="#a76b00" stroke-width="1.5"/>
+  <text x="715" y="155" text-anchor="middle" class="h">Model loop</text>
+  <text x="715" y="177" text-anchor="middle" class="s">open coding model</text>
+  <text x="715" y="195" text-anchor="middle" class="s">≤ N rounds, judged</text>
+  <path d="M690 220 C690 285 740 285 740 222" class="ln" marker-end="url(#a)"/>
+  <text x="715" y="300" text-anchor="middle" class="s">compile → keep or reject → retry</text>
+  <path d="M800 170 H835" class="ln" marker-end="url(#a)"/>
+  <!-- output -->
+  <rect x="840" y="40" width="140" height="190" rx="12" fill="#1d1d1b"/>
+  <text x="910" y="78" text-anchor="middle" class="h" style="fill:#fff">Result</text>
+  <text x="910" y="110" text-anchor="middle" class="s" style="fill:#d9d7cf">corrected code</text>
+  <text x="910" y="132" text-anchor="middle" class="s" style="fill:#d9d7cf">unified diff</text>
+  <text x="910" y="154" text-anchor="middle" class="s" style="fill:#d9d7cf">compiler log</text>
+  <text x="910" y="176" text-anchor="middle" class="s" style="fill:#d9d7cf">stage record</text>
+  <text x="910" y="198" text-anchor="middle" class="s" style="fill:#d9d7cf">test results</text>
+</svg>
