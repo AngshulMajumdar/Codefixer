@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-labelledby="t d">
+  <title id="t">Inside FixPass</title>
+  <desc id="d">FixPass gates the input, returns compiling programs unchanged, repairs syntax with a least-cost token search, repairs semantic errors from compiler diagnostics, and, when tests are given, searches typed edits ranked by fault localisation. Nothing is released unless it compiles and passes every supplied test.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d3d3a"/></marker>
+    <style>
+      text{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;fill:#1d1d1b}
+      .h{font-size:14.5px;font-weight:650}.s{font-size:12px;fill:#5c5b56}.ln{stroke:#3d3d3a;stroke-width:1.6;fill:none}
+    </style>
+  </defs>
+  <g fill="#e3f2ea" stroke="#1f7a4d" stroke-width="1.4">
+    <rect x="10" y="60" width="150" height="110" rx="10"/><rect x="190" y="60" width="150" height="110" rx="10"/>
+    <rect x="370" y="60" width="150" height="110" rx="10"/><rect x="550" y="60" width="150" height="110" rx="10"/>
+    <rect x="730" y="60" width="160" height="110" rx="10"/>
+  </g>
+  <text x="85" y="92" text-anchor="middle" class="h">1. Gate</text>
+  <text x="85" y="115" text-anchor="middle" class="s">single file,</text><text x="85" y="132" text-anchor="middle" class="s">console I/O</text>
+  <text x="265" y="92" text-anchor="middle" class="h">2. Syntax</text>
+  <text x="265" y="115" text-anchor="middle" class="s">least-cost token</text><text x="265" y="132" text-anchor="middle" class="s">search per parse error</text>
+  <text x="265" y="149" text-anchor="middle" class="s">compiler as oracle</text>
+  <text x="445" y="92" text-anchor="middle" class="h">3. Semantics</text>
+  <text x="445" y="115" text-anchor="middle" class="s">imports, misspelled</text><text x="445" y="132" text-anchor="middle" class="s">names, declarations,</text><text x="445" y="149" text-anchor="middle" class="s">returns, casts</text>
+  <text x="625" y="92" text-anchor="middle" class="h">4. Tests</text>
+  <text x="625" y="115" text-anchor="middle" class="s">typed AST edits</text><text x="625" y="132" text-anchor="middle" class="s">ranked by fault</text><text x="625" y="149" text-anchor="middle" class="s">localisation</text>
+  <text x="810" y="92" text-anchor="middle" class="h">5. Validate</text>
+  <text x="810" y="115" text-anchor="middle" class="s">fresh build,</text><text x="810" y="132" text-anchor="middle" class="s">every test passes,</text><text x="810" y="149" text-anchor="middle" class="s">or nothing released</text>
+  <path d="M160 115 H185" class="ln" marker-end="url(#a)"/><path d="M340 115 H365" class="ln" marker-end="url(#a)"/>
+  <path d="M520 115 H545" class="ln" marker-end="url(#a)"/><path d="M700 115 H725" class="ln" marker-end="url(#a)"/>
+  <text x="450" y="30" text-anchor="middle" class="h" style="font-size:16px">FixPass: a repairing compiler, no model, CPU only</text>
+  <text x="450" y="210" text-anchor="middle" class="s">Each step uses only the language's own compiler and, when given, the behavioural tests. Every decision is written to a report.</text>
+</svg>
